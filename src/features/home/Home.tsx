@@ -22,8 +22,15 @@ export default function Home(): JSX.Element {
     }
 
     return (
-        <Stack direction={"column"} spacing={1} sx={{minHeight: "90vh", display: "flex", justifyContent: "space-between", alignItems: "center"}}
-
+        <Stack
+               direction={"column"}
+               spacing={1}
+               sx={{
+                   minHeight: "90vh",
+                   display: "flex",
+                   justifyContent: "space-between",
+                   alignItems: "center",
+               }}
         >
             {/* Hero section */}
             <Box
@@ -72,7 +79,7 @@ export default function Home(): JSX.Element {
                 </Button>
             </Box>
 
-            <Grid container spacing={1} sx={{justifyContent: "center"}}>
+            <Grid container spacing={1} justifyContent={"center"}>
                 {cards.map((card) => <HomeCard key={card} card={card}/>)}
             </Grid>
 
