@@ -1,4 +1,4 @@
-import {Avatar, Box, Button, Grid, Stack, Typography} from "@mui/material";
+import {alpha, Avatar, Box, Button, Card, CardHeader, CardContent, Divider, Grid, Stack, Typography} from "@mui/material";
 import HomeCard from "@/features/home/components/HomeCard";
 import {getAuth, signInWithPopup} from "firebase/auth";
 import {useTranslation} from "react-i18next";
@@ -22,60 +22,104 @@ export default function Home(): JSX.Element {
     }
 
     return (
-        <Stack direction={"column"} spacing={1} sx={{minHeight: "90vh", display: "flex", justifyContent: "space-between", alignItems: "center"}}
-
-        >
-            {/* Hero section */}
-            <Box
-                sx={{
-                    height: "33vh",
-                    width: "100%",
-                    backgroundImage: `url("/productivity3.jpg")`,
-                    backgroundSize: "cover",
-                    backgroundPosition: "center",
-                    backgroundRepeat: "no-repeat",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    color: "white",
-                    textShadow: "0 2px 8px rgba(0,0,0,0.5)",
-                }}
-            >
-                <Typography variant="h3" sx={{fontWeight: 700, whiteSpace: "pre-line", margin: "50px"}}>
-                    {t("title")}
-                </Typography>
-            </Box>
-
-            {/* Content section */}
-
-            <Box sx={{margin: "16px", textAlign: "center"}}>
-                <Typography
-                    variant="h5"
-                    sx={{margin: 4}}
-                >
-                    {currentUser ? t("CTA-loggedIn") : t("CTA-loggedOut")}
-                </Typography>
-
-                <Button
-                    variant="outlined"
-                    color="primary"
-                    size="large"
-                    onClick={onLogin}
-                >
-                    {!currentUser ? <Avatar
-                        src={"https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"}
-                        alt={"Google Logo"}
-                        sx={{marginRight: 2}}
-                    /> : null}
-
-                    {currentUser ? t("button.loggedIn") : t("button.loggedOut")}
-                </Button>
-            </Box>
-
-            <Grid container spacing={1} sx={{justifyContent: "center"}}>
-                {cards.map((card) => <HomeCard key={card} card={card}/>)}
+        <Grid container spacing={{xs: 4, md: 6}} sx={{p: {xs: 2, sm: 4, md: 10}}}>
+            <Grid size={{xs: 12, md: 6}}>
+                <Typography variant={"body1"} color={"primary"}>{t("hero.tagline")}</Typography>
+                <Typography variant={"h3"} sx={{fontSize: {xs: "2rem", sm: "2.5rem", md: "3rem"}}}>{t("hero.title")}</Typography>
+                <Typography variant={"body1"} color={'text.secondary'}>{t("hero.text")}</Typography>
+                <Stack direction={{xs: "column", sm: "row"}} spacing={2} sx={{pt: 1, pb: 1}}>
+                    <Button variant="contained" color="primary" onClick={onLogin}>{t("button.continueWithGoogle")}</Button>
+                    <Button variant="outlined" color="text.secondary">{t("button.seeHowItWorks")}</Button>
+                </Stack>
+                <Typography variant={"caption"} color={"text.secondary"}>{t("hero.caption")}</Typography>
             </Grid>
-
-        </Stack>
+            <Grid size={{xs: 12, md: 6}}>
+                <Card title={'test'}>
+                    <CardHeader title={t("preview.title")}/>
+                    <CardContent>
+                        <Typography variant={"body2"} color={"primary"}>
+                            {t("preview.text")}
+                        </Typography>
+                    </CardContent>
+                </Card>
+            </Grid>
+            <Divider sx={{width:'100%'}}/>
+            <Grid size={12}>
+                <Stack direction={"column"} sx={{justifyContent:'start'}}>
+                    <Typography variant={"h4"}>{t("howItWorks.title")}</Typography>
+                    <Typography variant={"body1"}>{t("howItWorks.subtitle")}</Typography>
+                </Stack>
+                <Grid container spacing={{xs: 2, md: 12}} sx={{justifyContent:'space-around', pt: 2}}>
+                    <Grid size={{xs: 12, md: 4}}>
+                        <Card>
+                            <CardHeader title={<>
+                                <Typography variant={"body1"} color={"primary"}>{t("howItWorks.organise.label")}</Typography>
+                                <Typography variant={"h5"}>{t("howItWorks.organise.title")}</Typography>
+                            </>}/>
+                            <CardContent>
+                                <Typography variant={"body2"}>
+                                    {t("howItWorks.organise.text")}
+                                </Typography>
+                            </CardContent>
+                        </Card>
+                    </Grid>
+                    <Grid size={{xs: 12, md: 4}}>
+                        <Card>
+                            <CardHeader title={<>
+                                <Typography variant={"body1"} color={"secondary"}>{t("howItWorks.plan.label")}</Typography>
+                                <Typography variant={"h5"}>{t("howItWorks.plan.title")}</Typography>
+                            </>}/>
+                            <CardContent>
+                                <Typography variant={"body2"}>
+                                    {t("howItWorks.plan.text")}
+                                </Typography>
+                            </CardContent>
+                        </Card>
+                    </Grid>
+                    <Grid size={{xs: 12, md: 4}}>
+                        <Card>
+                            <CardHeader title={<>
+                                <Typography variant={"body1"} color={"ternary"}>{t("howItWorks.reflect.label")}</Typography>
+                                <Typography variant={"h5"}>{t("howItWorks.reflect.title")}</Typography>
+                            </>}/>
+                            <CardContent>
+                                <Typography variant={"body2"}>
+                                    {t("howItWorks.reflect.text")}
+                                </Typography>
+                            </CardContent>
+                        </Card>
+                    </Grid>
+                </Grid>
+            </Grid>
+            <Divider sx={{width:'100%'}}/>
+            <Grid size={12}>
+                <Typography variant={"h4"}>{t("realLife.title")}</Typography>
+                <Grid container spacing={{xs: 3, md: 12}} sx={{pt:2}}>
+                    <Grid size={{xs: 12, md: 4}}>
+                        <Typography variant={"h6"}>{t("realLife.ideas.title")}</Typography>
+                        <Typography variant={"body2"} color={"text.secondary"}>{t("realLife.ideas.text")}</Typography>
+                    </Grid>
+                    <Grid size={{xs: 12, md: 4}}>
+                        <Typography variant={"h6"}>{t("realLife.estimates.title")}</Typography>
+                        <Typography variant={"body2"}>{t("realLife.estimates.text")}</Typography>
+                    </Grid>
+                    <Grid size={{xs: 12, md: 4}}>
+                        <Typography variant={"h6"}>{t("realLife.mobile.title")}</Typography>
+                        <Typography variant={"body2"}>{t("realLife.mobile.text")}</Typography>
+                    </Grid>
+                </Grid>
+            </Grid>
+            <Card sx={{width: '100%', bgcolor: (theme) => alpha(theme.palette.primary.main, 0.12), border: 1, borderColor: (theme) => alpha(theme.palette.primary.main, 0.4)}}>
+                <CardContent>
+                    <Stack direction={{xs: "column", sm: "row"}} spacing={2} sx={{justifyContent:'space-between', alignItems: {sm: "center"}, width:'100%', p: {xs: 0, sm: 2}}} color={"primary"}>
+                        <Stack direction={"column"}>
+                            <Typography variant={"h5"}>{t("cta.title")}</Typography>
+                            <Typography variant={"body2"} color={"text.secondary"}>{t("cta.text")}</Typography>
+                        </Stack>
+                        <Button variant="contained" color="primary" onClick={onLogin}>{t("button.continueWithGoogle")}</Button>
+                    </Stack>
+                </CardContent>
+            </Card>
+        </Grid>
     );
 }

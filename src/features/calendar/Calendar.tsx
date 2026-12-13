@@ -3,7 +3,7 @@ import React, {useState} from "react";
 import DayView from "@/components/ui/day-view/DayView";
 import Calendar from "@/components/ui/calendar/Calendar";
 
-export default function PlanningScreen() {
+export default function Calendar() {
     const [date, setDate] = useState(() => new Date());
 
     return (

@@ -1,12 +1,13 @@
 {
   "title": "Take Control of Your Projects",
-  "CTA-loggedIn": "Manage projects efficiently and stay on the top of your game." ,
+  "CTA-loggedIn": "Manage projects efficiently and stay on the top of your game.",
   "CTA-loggedOut": "Start now and log by clicking the button below",
   "button": {
     "loggedIn": "View Projects",
-    "loggedOut": "Google Sign In"
+    "loggedOut": "Google Sign In",
+    "continueWithGoogle": "Continue with Google",
+    "seeHowItWorks": "See how it works"
   },
-
   "cards": {
     "success": {
       "title": "Success: The Power of Consistency",
@@ -20,5 +21,53 @@
       "title": "The Importance of Tracking: Stay on Course",
       "text": "Tracking your activities gives you valuable insights into your habits, strengths, and areas for improvement. It helps you stay accountable, celebrate milestones, and make informed decisions. The more you track, the more you grow!"
     }
+  },
+  "hero": {
+    "tagline": "Plan - Do - Reflect",
+    "title": "Turn your goals into a day you can actually do.",
+    "text": "Focus Track splits the areas of your life into goals and small steps, puts them in your day, and helps you learn from how it went.",
+    "caption": "Free to use. Sign in with your Google account, nothing to install."
+  },
+  "preview": {
+    "title": "TODO There will come an awesome project card here",
+    "text": "With an even better body"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "Three small habits, one loop.",
+    "organise": {
+      "label": "1 - Organise",
+      "title": "Split life into areas",
+      "text": "Programming, sport, home: each area holds goals, and each goal holds small steps you can finish in one sitting."
+    },
+    "plan": {
+      "label": "2 - Plan",
+      "title": "Put steps in your day",
+      "text": "Pick a step, give it a time, and see your day take shape. Unplanned steps wait in \"Up next\"."
+    },
+    "reflect": {
+      "label": "3 - Reflect",
+      "title": "Learn from how it went",
+      "text": "Mark a block done, note how it went, and see where your time really goes each week."
+    }
+  },
+  "realLife": {
+    "title": "Made for real life",
+    "ideas": {
+      "title": "Ideas without pressure",
+      "text": "Keep goals you're not ready for as ideas. Add notes now, start them when the time is right."
+    },
+    "estimates": {
+      "title": "Estimates that get better",
+      "text": "Compare planned time with the time things really took, so your next plan is more honest."
+    },
+    "mobile": {
+      "title": "On your phone too",
+      "text": "Check your day, finish a block and log it in seconds, wherever you are."
+    }
+  },
+  "cta": {
+    "title": "Start with one goal today.",
+    "text": "It takes a minute to set up your first area and step."
   }
 }

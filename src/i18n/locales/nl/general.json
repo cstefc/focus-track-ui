@@ -1,10 +1,10 @@
 {
   "routes": {
-    "login": "Aanmelden",
-    "home": "Startpagina",
-    "dashboard": "Dashboard",
-    "planning": "Planning",
-    "projects": "Projecten"
+    "home": "Home Pagina",
+    "today": "Vandaag",
+    "projects": "Projecten",
+    "calendar": "Calendar",
+    "insights": "Inzichten"
   },
   "button": {
     "confirm": "Bevestigen",
