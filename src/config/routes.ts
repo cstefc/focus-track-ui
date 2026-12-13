@@ -1,8 +1,9 @@
-import PlanningScreen from "@/features/planning/PlanningScreen";
 import Home from "@/features/home/Home";
-import Dashboard from "@/features/dashboard/Dashboard";
-import ProjectsScreen from "@/features/projects/ProjectsScreen";
+import Today from "@/features/today/Today"
 import ProjectScreen from "@/features/project/ProjectScreen";
+import ProjectsScreen from "@/features/projects/ProjectsScreen";
+import Calendar from "@/features/calendar/Calendar";
+import Dashboard from "@/features/dashboard/Dashboard";
 import {JSX} from "react";
 
 export interface RouteType {
@@ -16,16 +17,6 @@ export interface RouteType {
 const routes: RouteType[] = [
 
     /* -----| Public Routes |----- */
-
-    {
-        path: "/login",
-        // TODO
-        // component: Login,
-        component: Home,
-        name: "login",
-        protected: false,
-        navbar: false,
-    },
     {
         path: "",
         component: Home,
@@ -37,18 +28,11 @@ const routes: RouteType[] = [
     /* -----| Protected Routes |------ */
 
     {
-        path: "/dashboard",
-        component: Dashboard,
-        name: "dashboard",
+        path: "/today",
+        component: Today,
+        name: "today",
         protected: true,
-        navbar: false,
-    },
-    {
-        path: "/planning",
-        component: PlanningScreen,
-        name: "planning",
-        protected: true,
-        navbar: false,
+        navbar: true,
     },
     {
         path: "/projects",
@@ -63,7 +47,21 @@ const routes: RouteType[] = [
         name: "Project",
         protected: true,
         navbar: false,
-    }
+    },
+    {
+        path: "/planning",
+        component: Calendar,
+        name: "calendar",
+        protected: true,
+        navbar: true,
+    },
+    {
+        path: "/insights",
+        component: Dashboard,
+        name: "insights",
+        protected: true,
+        navbar: true,
+    },
 ];
 
 export default routes;

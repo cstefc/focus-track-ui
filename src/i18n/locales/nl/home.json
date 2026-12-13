@@ -4,7 +4,9 @@
   "CTA-loggedOut": "Start nu en log in door op de knop hieronder te klikken",
   "button": {
     "loggedIn": "Bekijk Projecten",
-    "loggedOut": "Log in met Google"
+    "loggedOut": "Log in met Google",
+    "continueWithGoogle": "Doorgaan met Google",
+    "seeHowItWorks": "Bekijk hoe het werkt"
   },
   "cards": {
     "success": {
@@ -19,5 +21,53 @@
       "title": "Het Belang van Opvolging: Blijf op Koers",
       "text": "Het opvolgen van je activiteiten geeft je waardevolle inzichten in je gewoontes, sterktes en verbeterpunten. Het helpt je verantwoordelijk te blijven, mijlpalen te vieren en weloverwogen beslissingen te nemen. Hoe meer je opvolgt, hoe meer je groeit!"
     }
+  },
+  "hero": {
+    "tagline": "Plannen - Doen - Reflecteren",
+    "title": "Maak van je doelen een dag die je echt kunt waarmaken.",
+    "text": "Focus Track verdeelt de domeinen van je leven in doelen en kleine stappen, plant ze in je dag en helpt je te leren uit hoe het ging.",
+    "caption": "Gratis te gebruiken. Log in met je Google-account, niets te installeren."
+  },
+  "preview": {
+    "title": "TODO Hier komt een geweldige projectkaart",
+    "text": "Met een nog betere inhoud"
+  },
+  "howItWorks": {
+    "title": "Hoe het werkt",
+    "subtitle": "Drie kleine gewoontes, één cyclus.",
+    "organise": {
+      "label": "1 - Organiseren",
+      "title": "Verdeel je leven in domeinen",
+      "text": "Programmeren, sport, thuis: elk domein bevat doelen, en elk doel bevat kleine stappen die je in één keer kunt afwerken."
+    },
+    "plan": {
+      "label": "2 - Plannen",
+      "title": "Zet stappen in je dag",
+      "text": "Kies een stap, geef hem een tijdstip en zie je dag vorm krijgen. Ongeplande stappen wachten in \"Volgende\"."
+    },
+    "reflect": {
+      "label": "3 - Reflecteren",
+      "title": "Leer uit hoe het ging",
+      "text": "Vink een blok af, noteer hoe het ging en zie elke week waar je tijd echt naartoe gaat."
+    }
+  },
+  "realLife": {
+    "title": "Gemaakt voor het echte leven",
+    "ideas": {
+      "title": "Ideeën zonder druk",
+      "text": "Bewaar doelen waar je nog niet klaar voor bent als ideeën. Voeg nu notities toe en begin eraan wanneer het moment daar is."
+    },
+    "estimates": {
+      "title": "Schattingen die beter worden",
+      "text": "Vergelijk de geplande tijd met de tijd die iets echt kostte, zodat je volgende planning eerlijker is."
+    },
+    "mobile": {
+      "title": "Ook op je gsm",
+      "text": "Bekijk je dag, werk een blok af en log het in enkele seconden, waar je ook bent."
+    }
+  },
+  "cta": {
+    "title": "Begin vandaag met één doel.",
+    "text": "Je eerste domein en stap instellen duurt maar een minuutje."
   }
 }

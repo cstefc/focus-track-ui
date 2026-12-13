@@ -1,10 +1,10 @@
 {
   "routes": {
-    "login": "Login",
     "home": "Home",
-    "dashboard": "Dashboard",
-    "planning": "Planning",
-    "projects": "Projects"
+    "today": "Today",
+    "projects": "Projects",
+    "calendar": "Calendar",
+    "insights": "Insights"
   },
   "button": {
     "confirm": "Confirm",
