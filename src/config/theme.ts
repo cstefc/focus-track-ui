@@ -17,6 +17,9 @@ export const lightTheme = createTheme({
         secondary: {
             main: "#9c27b0",        // accent purple
         },
+        ternary: {
+            main: "#30a66b",          // soft green, matches the purple accent
+        },
         background: {
             default: "#f7f9fc",     // ultra-light gray-blue
             paper: "#ffffff",       // pure white surfaces
@@ -54,17 +57,20 @@ export const darkTheme = createTheme({
         secondary: {
             main: "#ce93d8",        // mauve accent
         },
+        ternary: {
+            main: "#92d8b5",          // mint, matches the mauve accent
+        },
         background: {
             default: "#121212",     // pure dark
             paper: "#1e1e1e",       // elevated surfaces
         },
         text: {
             primary: "#ffffff",
-            secondary: "rgba(255,255,255,0.7)",
+            secondary: "rgb(161 161 161 / 0.7)",
         }
     },
     shape: {
-        borderRadius: 12
+        borderRadius: 20
     },
     components: {
         MuiPaper: {
